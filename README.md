@@ -1,163 +1,133 @@
 # Hi, I'm Yuju Heo 👋
 
-Backend Engineer
+Backend Engineer focused on building reliable enterprise systems.
 
-Building reliable backend systems for enterprise data processing, search, and production stability.
-
-Spring Boot · MSA · Excel Data Pipeline · OpenSearch · Transaction Architecture
+Spring Boot · MSA · Data Pipeline · OpenSearch · Transaction Architecture
 
 ---
 
-## About Me
+# About Me
 
-I am a backend engineer working in a Spring Boot-based MSA environment.
+Backend engineer experienced in building enterprise systems using Spring-based architectures.
 
-Rather than focusing only on feature implementation, I care about designing systems that consider **data flow, transaction boundaries, and production stability**.
+I focus on designing stable backend services rather than simply implementing features.
 
-My main interests include:
+My main interests are:
 
-- Transaction architecture design
-- Enterprise data processing systems
-- Search architecture using OpenSearch
-- Production issue analysis and system improvement
-
----
-
-## Tech Stack
-
-### Backend
-
-- Java
-- Spring Boot
-- REST API
-- MSA Architecture
-
-### Database
-
-- MySQL
-- MariaDB
-- Oracle
-
-### Search / Data
-
-- OpenSearch
-- Apache POI
-- Excel Data Processing
-
-### Infrastructure
-
-- Linux
-- Jenkins
-- AWS S3
+* Transaction architecture design
+* Enterprise data processing
+* Search system architecture
+* Production issue analysis
 
 ---
 
-## Engineering Highlights
+# Tech Stack
 
-### Transaction Architecture Improvement
+## Backend
 
-Analyzed a production incident where a failure in a post-processing task caused the entire transaction to roll back.
+* Java
+* Spring Framework / Spring Boot
+* REST API
+* MSA Architecture
 
-Improved system stability by separating transaction boundaries using **Spring Transaction Propagation**, allowing non-critical failures without impacting core data operations.
+## Database
 
----
+* MySQL
+* MariaDB
+* Oracle
 
-### Excel Data Processing Pipeline
+## Search / Data
 
-Implemented an Excel upload and validation pipeline using **Apache POI**.
+* OpenSearch
+* Apache POI
+* Excel Data Processing
 
-The pipeline includes:
+## Frontend
 
-Excel Upload  
-→ POI Parsing  
-→ Header Mapping  
-→ Data Validation  
-→ Database Insert  
+* JavaScript
+* jQuery
+* Nexacro
 
-This automated previously manual data processing workflows and improved data reliability.
+## Infrastructure
 
----
-
-### OpenSearch Search Architecture
-
-Designed a search architecture using **OpenSearch** to overcome limitations of DB-based query performance.
-
-Search flow:
-
-Database  
-→ AWS S3  
-→ OpenSearch Index  
-→ Search API  
-
-This separated **data storage and search responsibilities**, improving scalability and query performance.
+* Linux
+* Jenkins
+* AWS S3
 
 ---
 
-## Case Study
+# Key Engineering Experience
 
-### Production Incident Analysis & Transaction Architecture Improvement
+## 1. Transaction Architecture Improvement
 
-**Problem**
+Redesigned Spring XML-based transaction configuration to resolve production issues in multi-database environments.
 
-A failure in a post-processing task caused the entire service transaction to roll back, including critical data operations.
+Key work
 
-**Solution**
+* Analyzed transaction rollback issues in production
+* Separated TransactionManager per database
+* Applied transaction boundaries using AOP pointcuts
 
-Redesigned transaction boundaries using **Spring Transaction Propagation** to separate core data operations from secondary processes.
+Result
 
-**Result**
-
-Reduced the impact scope of failures and improved production system stability.
-
----
-
-### Excel Data Processing System
-
-Designed a structured Excel data pipeline that handles:
-
-- dynamic header mapping
-- data validation
-- structured database insertion
-
-This improved reliability and reduced manual processing in enterprise data workflows.
+* Reduced DB lock issues
+* Stabilized transaction rollback scope
+* Improved service reliability
 
 ---
 
-### OpenSearch-based Search System
+## 2. Excel Data Pipeline
 
-Introduced OpenSearch to handle complex search requirements that were difficult to support using traditional database queries.
+Implemented a robust Excel upload and processing pipeline.
 
-This enabled:
+Key work
 
-- flexible filtering
-- scalable search performance
-- separation of storage and search architecture
+* Apache POI based Excel parsing
+* Dynamic header mapping
+* Merged cell processing
+* Data validation pipeline
+
+Result
+
+* Stable large data upload
+* Flexible Excel structure support
 
 ---
 
-## Engineering Philosophy
+## 3. OpenSearch-based Search System
 
-I believe backend development is not only about implementing features,  
-but about **designing systems that operate reliably in production environments**.
+Designed a search system using OpenSearch for large dataset retrieval.
+
+Key work
+
+* Query DSL implementation
+* Filter and sorting support
+* S3 data integration
+
+Result
+
+* Faster search performance compared to DB queries
+
+---
+
+# Engineering Principles
 
 I focus on:
 
-- Data flow oriented design
-- Clear transaction boundaries
-- Production stability
-- Practical problem solving
+* Building stable backend architectures
+* Solving production issues
+* Designing systems for scalability and maintainability
 
 ---
 
-## Contact
+# Contact
 
-LinkedIn  
-https://www.linkedin.com/in/yuju-heo-068648202
+Portfolio
+https://portfolio.yujjuu22.workers.dev
 
-Email  
-yujjuu22@gmail.com
+GitHub
+https://github.com/yujjuu22
 
----
 
 ## Tech Badges
 
